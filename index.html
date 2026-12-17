@@ -7,18 +7,18 @@
   </head>
   <body>
     <h1>Đăng ký ở ký túc xá học kỳ hè</h1>
-    <p>Phiếu dành cho sinh viên ở lại trường học kỳ hè. Hạn nộp: hết ngày 30 tháng 5.</p>
-    <form action="/phong-he" method="post">
-      <p>
+   <p>Phiếu dành cho sinh viên ở lại trường học kỳ hè. Hạn nộp: hết ngày 30 tháng 5.</p>
+     <form action="/phong-he" method="post">
+   <p>
         <label for="ho-ten">Họ tên</label>
         <input type="text" id="ho-ten" name="ho_ten" required>
-      </p>
-      <p>
-        <label for="ma-sinh-vien">Mã sinh viên</label>
-        <input type="text" id="ma-sinh-vien" name="ma_sinh_vien" required>
     </p>
-    <div>
-    <p>Loại phòng</p>
+    <p>
+      <label for="ma-sinh-vien">Mã sinh viên</label>
+      <input type="text" id="ma-sinh-vien" name="ma_sinh_vien" required>
+   </p>
+  <div>
+  <p>Loại phòng</p>
         <input type="radio" id="phong-4" name="loai_phong" value="phong_4" required>
         <label for="phong-4">Phòng 4 người </label>
         <input type="radio" id="phong-6" name="loai_phong" value="phong_6">
@@ -26,12 +26,12 @@
   </div>
   <br>
   <div>
-        <label for="khu-nha">Khu nhà</label>
-        <select id="khu-nha" name="khu_nha">
+    <label for="khu-nha">Khu nhà</label>
+    <select id="khu-nha" name="khu_nha">
         <option value="nha_a">Nhà A</option>
         <option value="nha_b">Nhà B</option>
         <option value="nha_c">Nhà C</option>
-        </select>
+    </select>
   </div> 
   <div>
        <p>Tiện ích muốn dùng:</p>
@@ -44,9 +44,9 @@
  </div>
   <br>
   <div>
-       <label for="ghi-chu">Ghi chú</label>
+      <label for="ghi-chu">Ghi chú</label>
        <textarea id="ghi-chu" name="ghi_chu" maxlength="150"></textarea>
-       </div>
+  </div>
        <button type="submit">Gửi phiếu</button>
        <button type="reset">Nhập lại</button>
   </form>
